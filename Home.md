@@ -10,4 +10,8 @@ Slides: [to come]
 
 [Content Flow testing](https://github.com/USDAForestService/fs-open-forest-platform/wiki/Usability-Testing:-Special-Uses-(Content-Flow-Study)-June-2019)
 
+## 18F's open resources
 
+[18F guide to 18F guides](https://18f.gsa.gov/guides/)
+
+[18F Github repositories](https://github.com/18F/)
