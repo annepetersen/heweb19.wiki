@@ -1,6 +1,6 @@
 Links for the HighEdWeb 2019 Content/UX Academy session [Usability Testing in the Open](https://contentux.highedweb.org/schedule/usability-testing-in-the-open/).
 
-Slides: [to come]
+[Slides](https://www.slideshare.net/apetersen/usability-testing-in-the-open)
 
 ## Open Forest
 
