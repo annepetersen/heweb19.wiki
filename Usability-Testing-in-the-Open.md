@@ -15,3 +15,5 @@ Links for the HighEdWeb 2019 Content/UX Academy session [Usability Testing in th
 [18F guide to 18F guides](https://18f.gsa.gov/guides/)
 
 [18F Github repositories](https://github.com/18F/)
+
+[Example usability test script](https://methods.18f.gov/usability-test-script/)
