@@ -16,4 +16,6 @@ Links for the HighEdWeb 2019 Content/UX Academy session [Usability Testing in th
 
 [18F Github repositories](https://github.com/18F/)
 
+[The method of usability testing, described succinctly](https://methods.18f.gov/validate/usability-testing/)
+
 [Example usability test script](https://methods.18f.gov/usability-test-script/)
